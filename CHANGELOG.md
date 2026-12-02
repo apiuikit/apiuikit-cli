@@ -1,5 +1,11 @@
 # @apiuikit/cli
 
+## 0.7.1
+
+### Patch Changes
+
+- e62e792: Bump @apiuikit/web-component to v2.0.0.
+
 ## 0.7.0
 
 ### Minor Changes
